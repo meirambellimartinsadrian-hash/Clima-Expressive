@@ -1,0 +1,64 @@
+
+# Android e Gradle
+.gradle/
+**/build/
+local.properties
+*.apk
+*.aab
+*.jks
+*.keystore
+.idea/
+*.iml
+
+# Credenciais
+.env
+.env.*
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Android e Gradle
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+*.apk
+*.aab
+
+# Backups e versões antigas
+*.bak
+*BACKUP*
+*backup*
+*ANTES*
+*.orig
+
+# Logs de compilação
+*.log
+build-*.txt
+erro*.txt
+
+# Credenciais e assinatura
+.env
+.env.*
+*.jks
+*.keystore
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+
+# Backups internos
+*.bak*
+*.backup*
+*.old
+*.orig
+*~
+
+# Backups internos
+*.bak*
+*.backup*
+*.old
+*.orig
+*~

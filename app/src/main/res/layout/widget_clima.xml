@@ -1,0 +1,100 @@
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/widget_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_clima_bg">
+
+    <ViewFlipper
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:autoStart="true"
+        android:flipInterval="800"
+        android:importantForAccessibility="no">
+
+        <ImageView
+            android:id="@+id/widget_anim_frame_1"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/widget_anim_partly_0"/>
+
+        <ImageView
+            android:id="@+id/widget_anim_frame_2"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/widget_anim_partly_1"/>
+
+        <ImageView
+            android:id="@+id/widget_anim_frame_3"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="fitXY"
+            android:src="@drawable/widget_anim_partly_2"/>
+    </ViewFlipper>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_vertical"
+    android:padding="16dp"
+    >
+
+    <TextView
+        android:id="@+id/widget_city"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Jaboticabal"
+        android:textColor="#FFFFFF"
+        android:textSize="15sp"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <ImageView
+                android:id="@+id/widget_icon"
+                android:layout_width="76dp"
+                android:layout_height="60dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="Nimbus"
+                android:src="@drawable/nimbus_widget_partly"/>
+
+        <TextView
+            android:id="@+id/widget_temp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="--°"
+            android:textSize="40sp"
+            android:textColor="#FFFFFF"
+            android:paddingStart="10dp"/>
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/widget_desc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Aguardando atualização"
+        android:textSize="14sp"
+        android:textColor="#FFFFFF"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+
+    <TextView
+        android:id="@+id/widget_details"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Sensação --°  •  Umidade --%"
+        android:textColor="#DDEAFF"
+        android:textSize="12sp"
+        android:maxLines="1"
+        android:ellipsize="end"/>
+</LinearLayout>
+</FrameLayout>
