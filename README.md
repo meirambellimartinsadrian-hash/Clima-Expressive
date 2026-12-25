@@ -8,6 +8,29 @@
 
 <!-- SCREENSHOTS_END -->
 
+<!-- DEV_INFO_START -->
+
+## 🇧🇷 Sobre o desenvolvimento
+
+O Clima Expressive foi desenvolvido diretamente em um smartphone
+Android, utilizando o Termux para programação, compilação e
+gerenciamento do projeto.
+
+| Informação | Detalhes |
+|---|---|
+| País | Brasil 🇧🇷 |
+| Dispositivo | Motorola Moto G35 5G |
+| Sistema operacional | Android 15 |
+| Ambiente de desenvolvimento | Termux |
+| Linguagem | Kotlin |
+| Compilação | Gradle |
+| Controle de versão | Git e GitHub |
+
+**Desenvolvido no celular, do código ao APK.** 📱
+
+<!-- DEV_INFO_END -->
+
+
 
 Aplicativo Android de previsão do tempo com design expressivo e o mascote Nimbus.
 
